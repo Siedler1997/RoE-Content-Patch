@@ -220,7 +220,7 @@
 	<Icon classname="GGUI::COnScreenIconProps">
 		<IconName>MinimapSpear</IconName>
 		<!-- reserved, do not delete -->
-		<TextureName>IconsTiny.png</TextureName>
+		<TextureName>IconsTiny2.png</TextureName>
 		<U>0</U>
 		<V>0</V>
 		<U2>1</U2>

@@ -270,9 +270,6 @@ function InitOverwriteSelectionEx2()
                     GUI_Military.StrengthUpdate()
 
                     GUI_MultiSelection.CreateMultiSelection(_Source)
-            
-                    XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
-                    XGUIEng.ShowAllSubWidgets("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
 
                 elseif EntityType == Entities.U_Thief then
 
@@ -286,9 +283,6 @@ function InitOverwriteSelectionEx2()
                     XGUIEng.ShowAllSubWidgets("/InGame/Root/Normal/AlignBottomRight/DialogButtons/Thief",1)
 
                     GUI_MultiSelection.CreateMultiSelection(_Source)
-            
-                    --XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
-                    --XGUIEng.ShowAllSubWidgets("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
             
                 elseif EntityType == Entities.U_Helbardier or EntityType == Entities.U_Bear or EntityType == Entities.U_BlackBear or EntityType == Entities.U_PolarBear
                     or EntityType == Entities.U_Wolf_Grey or EntityType == Entities.U_Wolf_White or EntityType == Entities.U_Wolf_Black or EntityType == Entities.U_Wolf_Brown
@@ -308,9 +302,6 @@ function InitOverwriteSelectionEx2()
                     XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/Military/Attack",1)
             
                     GUI_MultiSelection.CreateMultiSelection(_Source)
-            
-                    XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
-                    XGUIEng.ShowAllSubWidgets("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
 
                 elseif EntityType == Entities.U_AmmunitionCart then
 
@@ -325,9 +316,6 @@ function InitOverwriteSelectionEx2()
                     XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/AmmunitionCart",1)
 
                     GUI_MultiSelection.CreateMultiSelection(_Source)
-            
-                    XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
-                    XGUIEng.ShowAllSubWidgets("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
 
                 elseif (EntityType == Entities.U_CatapultCart
                 or EntityType == Entities.U_SiegeTowerCart
@@ -346,9 +334,6 @@ function InitOverwriteSelectionEx2()
                     XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SiegeEngineCart",1)
 
                     GUI_MultiSelection.CreateMultiSelection(_Source)
-            
-                    XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
-                    XGUIEng.ShowAllSubWidgets("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
 
                 elseif Logic.IsEntityInCategory(EntityID,EntityCategories.Leader) == 1 then
 
@@ -365,9 +350,6 @@ function InitOverwriteSelectionEx2()
                     GUI_Military.StrengthUpdate()
 
                     GUI_MultiSelection.CreateMultiSelection(_Source)
-            
-                    XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
-                    XGUIEng.ShowAllSubWidgets("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
 
                 elseif EntityType == Entities.U_TradeGatherer then
                     --no selection menu
@@ -415,9 +397,6 @@ function InitOverwriteSelectionEx2()
                     end
 
                     GUI_MultiSelection.CreateMultiSelection(_Source)
-            
-                    XGUIEng.ShowWidget("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
-                    XGUIEng.ShowAllSubWidgets("/InGame/Root/Normal/AlignBottomRight/DialogButtons/SuspendUnit",1)
 
                 elseif EntityType == Entities.U_MilitaryTrap then
 
