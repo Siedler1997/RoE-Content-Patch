@@ -343,4 +343,7 @@
 <string id="TimerButtonDisplay" MD5Hash="D41D8CD98F00B204E9800998ECF8427E" mod="20070917120836" WorkInProgress="" CharacterGroup="" LipSync="" ThroneRoom="" Comments=""><![CDATA[]]></string>
 <string id="TimerButtonMinimize" MD5Hash="D41D8CD98F00B204E9800998ECF8427E" mod="20070917120845" WorkInProgress="" CharacterGroup="" LipSync="" ThroneRoom="" Comments=""><![CDATA[]]></string>
 <string id="TutorialNextButton" MD5Hash="D41D8CD98F00B204E9800998ECF8427E" mod="20070917120848" WorkInProgress="" CharacterGroup="" LipSync="" ThroneRoom="" Comments=""><![CDATA[]]></string>
+
+<!-- Unofficial Patch -->
+<string id="DismissUnit">- Entlässt die selektierte Einheit{cr}- Battalions werden Soldat für Soldat aufgelöst.</string>
 </root>
