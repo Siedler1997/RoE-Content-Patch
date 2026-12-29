@@ -316,6 +316,8 @@ Folgende Änderungen wurden vorgenommen:
 			- Kann durch überschreiben der Funktion 'PlayerChangePlayerColor2(_newColor)' im global Script korrigiert werden
 			- Beispiel in 'SE_ReturnToRossotorres'
     - NPC Charaktere können nicht mehr Spieler 0 angehören
+	- Händler können nun bis zu acht Waren anbieten statt wie bisher vier
+		- Gilt (noch) nicht für Handelsposten
 - Maps
 	- Kampagnen
 		- Hauptspiel-Kampagne auch im AddOn spielbar
@@ -336,7 +338,7 @@ Folgende Änderungen wurden vorgenommen:
 		- Siegbedingung 'Erzherzog werden' durch 'Kathedrale bauen' ersetzt
 		- SP
 			- Einige MP-Maps wurden für SP optimiert und sind dort problemlos spielbar
-				- ToDo: aktuell noch nicht so sehr, aber ich arbeite dran :D
+				- ToDo: aktuell noch nicht so sehr, aber ich arbeite daran :D
 			- Neue Map 'Rückkher nach Rossotorres'
 		- MP
 			- Alle Maps aus Hauptspiel und AddOn stehen zur Verfügung
