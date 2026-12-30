@@ -25,6 +25,7 @@ GameCallback_LoadScriptFiles = function()
     Script.Load("Script\\Shared\\ScriptSystems\\SharedMultiplayerEx2.lua" )
     InitSharedOverwriteEx2()
 
+    Script.Load( "Script\\Global\\AI\\AIPlayerEx2.lua" )
     Script.Load( "Script\\Global\\MainMapScript\\GlobalMainMapScriptEx2.lua" )
     Script.Load( "Script\\Global\\Multiplayer\\MultiplayerEx2.lua" )
     Script.Load( "Script\\Global\\ScriptSystems\\GlobalEndStatisticSystemEx2.lua" )

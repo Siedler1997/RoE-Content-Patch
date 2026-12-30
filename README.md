@@ -289,6 +289,8 @@ Folgende Änderungen wurden vorgenommen:
 			- Wirkt sich auf das gewählte Wappen und ALLE Maps aus
 			- Hat keinen Einfluss auf den Multiplayer
 	- Kampfmusik nach Klimazonen getrennt (als verschiedene Playlists)
+	- Händler können nun bis zu acht Waren anbieten statt wie bisher vier
+		- Gilt (noch) nicht für Handelsposten
 	- Baumenü
 		- Kategorien für Kleidung, Reinigungsgüter und Unterhaltung in einer zusammengefasst
 		- BeautificationMenu 
@@ -316,8 +318,6 @@ Folgende Änderungen wurden vorgenommen:
 			- Kann durch überschreiben der Funktion 'PlayerChangePlayerColor2(_newColor)' im global Script korrigiert werden
 			- Beispiel in 'SE_ReturnToRossotorres'
     - NPC Charaktere können nicht mehr Spieler 0 angehören
-	- Händler können nun bis zu acht Waren anbieten statt wie bisher vier
-		- Gilt (noch) nicht für Handelsposten
 - Maps
 	- Kampagnen
 		- Hauptspiel-Kampagne auch im AddOn spielbar

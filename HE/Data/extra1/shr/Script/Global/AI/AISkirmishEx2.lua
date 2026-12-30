@@ -102,8 +102,21 @@ end
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 function AISkirmish_UpdateStrength(_AIPlayer)
+    local Leaders = { Logic.GetPlayerEntitiesInCategory(_AIPlayer.m_PlayerID, EntityCategories.Leader) }
+    local SpearCount = 0
+    for i = 1, #Leaders, 1 do
+        if Logic.LeaderGetSoldiersType(Leaders[i]) == Entities.U_MilitarySpear then
+            SpearCount = SpearCount + 1
+        end
+    end
+    --GUI_Note(SpearCount)
 
-	if ((_AIPlayer.Skirmish.NumberOfDefendSwordmen + _AIPlayer.Skirmish.NumberOfDefendBowmen) < 10) then
+    --Simulate game needing spearmen
+    if SpearCount < _AIPlayer.Skirmish.NumberOfDefendSpearmen then
+        GameCallback_AIDefendArmyNeedsSpearmen(_AIPlayer.m_PlayerID, _AIPlayer.Skirmish.NumberOfDefendSpearmen - SpearCount)
+    end
+
+	if ((_AIPlayer.Skirmish.NumberOfDefendSwordmen + _AIPlayer.Skirmish.NumberOfDefendBowmen + _AIPlayer.Skirmish.NumberOfDefendSpearmen) < 10) then
 	
     	if (_AIPlayer.Skirmish.Timer % (10 * 60) == 0) then
 			local randomtype = Logic.GetRandom(11)
@@ -231,11 +244,13 @@ function AISkirmish_AIDefendArmyNeedsSpearmen(_AIPlayer, _Number)
     if (_AIPlayer.Skirmish == nil) then
         return
     end        
-
+    -- The game wont recruit them itself so the AI needs to cheat
+    --[[
     if (_AIPlayer.Skirmish.CheatDefense == false) then
         return
     end
-
+    GUI_Note("AISkirmish_AIDefendArmyNeedsSpearmen")
+    --]]
     if ((Logic.GetTime() == _AIPlayer.Skirmish.Last_CheatTime) or
         (Logic.GetTime() > _AIPlayer.Skirmish.Last_CheatTime + SKIRMISH_CHEAT_TIME)) then
         

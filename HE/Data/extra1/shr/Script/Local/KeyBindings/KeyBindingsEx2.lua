@@ -29,6 +29,7 @@ function InitOverwriteKeyBindingsEx2()
             OldDebugKeyBindings_Init()
             
             Input.KeyBindDown(Keys.ModifierControl + Keys.NumPad8, "KeyBindings_ToggleRights()", 2, true)
+            Input.KeyBindDown(Keys.ModifierControl + Keys.NumPad9, "KeyBindings_CreateBattalionOnMousePositionForActiveGUIPlayer(Entities.U_MilitarySpear)", 2, true)
         end
     end
 
