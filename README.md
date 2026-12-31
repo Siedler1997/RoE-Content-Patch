@@ -297,7 +297,10 @@ Folgende Änderungen wurden vorgenommen:
 			- verschönert
 			- In 2 seperate Menüs aufgeteilt
 		- Tooltips leicht verbreitert
-	- Unterschiedliche Festival-Musik, je nachdem, ob der Anlass eine Heldenbeförderung oder ein normales Fest ist
+	- Festivals
+		- Baderinnen gehen ebenfalls hin und können sogar Ehefrauen finden
+			- Die Wahrscheinlichkeit, tatsächlich eine zu finden, ist jedoch geringer als bei männlichen Siedlern (10% statt 30%)
+		- Unterschiedliche Festival-Musik, je nachdem, ob der Anlass eine Heldenbeförderung oder ein normales Fest ist
 	- Niederlagen-Kamerarotation deutlich verlangsamt
 	- Sieg und Niederlage haben jeweils eine Art 'Jingle'
 	- Krankheiten treten nun schon ab 101 Siedlern auf, nicht erst ab 151
