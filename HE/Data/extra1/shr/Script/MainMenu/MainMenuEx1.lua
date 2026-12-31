@@ -73,7 +73,7 @@ end
 function GetLoadScreen(_remappedKnightId, _tex)
     local filename
     if _remappedKnightId == 0 then
-        filename = "loadscreens\\" .. _tex .. "_old.png"
+        filename = "loadscreens\\" .. _tex .. ".png"
     else
         filename = "loadscreens\\" .. _tex .. _remappedKnightId .. ".png"
     end
