@@ -3874,8 +3874,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>65.</X>
-                          <Y>87.</Y>
+                          <X>45.</X>
+                          <Y>85.</Y>
                           <W>40.</W>
                           <H>30.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -3978,8 +3978,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>115.</X>
-                          <Y>87.</Y>
+                          <X>105.</X>
+                          <Y>85.</Y>
                           <W>40.</W>
                           <H>30.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4083,7 +4083,7 @@
                          <TabIndex>0</TabIndex>
                          <Rectangle>
                           <X>165.</X>
-                          <Y>87.</Y>
+                          <Y>85.</Y>
                           <W>40.</W>
                           <H>30.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4186,8 +4186,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>215.</X>
-                          <Y>87.</Y>
+                          <X>225.</X>
+                          <Y>85.</Y>
                           <W>40.</W>
                           <H>30.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4290,8 +4290,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>65.</X>
-                          <Y>157.</Y>
+                          <X>45.</X>
+                          <Y>155.</Y>
                           <W>40.</W>
                           <H>30.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4394,8 +4394,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>115.</X>
-                          <Y>157.</Y>
+                          <X>105.</X>
+                          <Y>155.</Y>
                           <W>40.</W>
                           <H>30.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4499,7 +4499,7 @@
                          <TabIndex>0</TabIndex>
                          <Rectangle>
                           <X>165.</X>
-                          <Y>157.</Y>
+                          <Y>155.</Y>
                           <W>40.</W>
                           <H>30.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4602,8 +4602,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>215.</X>
-                          <Y>157.</Y>
+                          <X>225.</X>
+                          <Y>155.</Y>
                           <W>40.</W>
                           <H>30.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4706,8 +4706,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>55.</X>
-                          <Y>50.</Y>
+                          <X>35.</X>
+                          <Y>48.</Y>
                           <W>44.</W>
                           <H>44.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4796,8 +4796,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>105.</X>
-                          <Y>50.</Y>
+                          <X>95.</X>
+                          <Y>48.</Y>
                           <W>44.</W>
                           <H>44.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4887,7 +4887,7 @@
                          <TabIndex>0</TabIndex>
                          <Rectangle>
                           <X>155.</X>
-                          <Y>50.</Y>
+                          <Y>48.</Y>
                           <W>44.</W>
                           <H>44.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -4976,8 +4976,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>205.</X>
-                          <Y>50.</Y>
+                          <X>215.</X>
+                          <Y>48.</Y>
                           <W>44.</W>
                           <H>44.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -5066,8 +5066,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>55.</X>
-                          <Y>120.</Y>
+                          <X>35.</X>
+                          <Y>118.</Y>
                           <W>44.</W>
                           <H>44.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -5156,8 +5156,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>105.</X>
-                          <Y>120.</Y>
+                          <X>95.</X>
+                          <Y>118.</Y>
                           <W>44.</W>
                           <H>44.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -5247,7 +5247,7 @@
                          <TabIndex>0</TabIndex>
                          <Rectangle>
                           <X>155.</X>
-                          <Y>120.</Y>
+                          <Y>118.</Y>
                           <W>44.</W>
                           <H>44.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
@@ -5336,8 +5336,8 @@
                          <PassOnMouseEventsFlag>false</PassOnMouseEventsFlag>
                          <TabIndex>0</TabIndex>
                          <Rectangle>
-                          <X>205.</X>
-                          <Y>120.</Y>
+                          <X>215.</X>
+                          <Y>118.</Y>
                           <W>44.</W>
                           <H>44.</H>
                           <KeepAspectRatio>true</KeepAspectRatio>
