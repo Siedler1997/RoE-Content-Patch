@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<PlayList>
+
+  <PlayListEntry>
+    <FileName>music\S6_11_village_north_europe.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+
+  <PlayListEntry>
+    <FileName>music\S6_12_village_middle_europe.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_13_village_south_europe.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_14_village_north_africa.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_15_city_north_europe.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_16_city_middle_europe.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_17_city_south_europe.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_18_city_north_africa.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_29_back_north_europe1.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_30_back_north_europe2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_31_back_north_europe3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_32_back_north_europe4.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_33_back_north_europe5.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_34_back_middle_europe1.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_35_back_middle_europe2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_36_back_middle_europe3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_37_back_middle_europe4.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_38_back_middle_europe5.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_39_back_south_europe1.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_40_back_south_europe2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_41_back_south_europe3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_42_back_south_europe4.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_43_back_south_europe5.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_44_back_north_africa1.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_45_back_north_africa2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_46_back_north_africa3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_47_back_north_africa4.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_48_back_north_africa5.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_53_var_back_north_europe2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_54_var_back_north_europe3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_55_var_back_middle_europe2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_56_var_back_middle_europe3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_57_var_back_south_europe2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_58_var_back_south_europe3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_59_var_back_north_africa2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_60_var_back_north_africa3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+
+  <PlayListEntry>
+    <FileName>music\S6_01_back_asia1.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+
+  <PlayListEntry>
+    <FileName>music\S6_02_back_asia2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+
+  <PlayListEntry>
+    <FileName>music\S6_03_back_asia3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+
+  <PlayListEntry>
+    <FileName>music\S6_04_back_asia4.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_05_var_back_asia1.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_06_var_back_asia2.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+  <PlayListEntry>
+    <FileName>music\S6_07_var_back_asia3.mp3</FileName>
+    <Type>Normal</Type>
+    <Chance>10</Chance>
+  </PlayListEntry>
+  
+</PlayList>
