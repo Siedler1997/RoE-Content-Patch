@@ -103,6 +103,12 @@ Folgende Änderungen wurden vorgenommen:
 					- Ausnahme: Doppelter Schaden gegen Reiter (30)
 				- Höherer Angriffscooldown (2,5 Sek. < 3 Sek.)
 				- Höhere Reichweite (2,5sm > 1,5sm)
+		- Hellebardiere
+			- Basieren auf den Hellebardieren in DEdK
+			- Haben noch etwas bessere Stats als Streitlanzenträger
+			- Sind Einzelgänger
+			- NICHT rekrutierbar, aber kontrollierbar
+				- Für Mapper: Gut nutzbar als NPCs bzw. Dekoration
 		- Kavaliere
 			- Inspiriert von den berittenen Schwertkämpfern in DEdK
 			- Rekrutierung 
@@ -123,12 +129,6 @@ Folgende Änderungen wurden vorgenommen:
 				- Höherer Schaden (80 > 50)
 				- Geringere Feuerrate (7,5 Sek. > 5 Sek.)
 			- Verfügbar mit dem Titel 'Erzherzog'
-		- Hellebardiere
-			- Basieren auf den Hellebardieren in DEdK
-			- Haben noch etwas bessere Stats als Streitlanzenträger
-			- Sind Einzelgänger
-			- NICHT rekrutierbar, aber kontrollierbar
-				- Für Mapper: Gut nutzbar als NPCs bzw. Dekoration
 		- Raubtiere 
 			- Sind als kontrollierbare Militäreinheiten verfügbar
 				- Bären (3), Löwen (2), Wölfe (4), Tiger (2), Hunde (3), Katzen (3)
