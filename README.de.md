@@ -6,8 +6,8 @@ Dieser inoffizielle Content-Patch nimmt einige Optimierungen am Spiel 'Die Siedl
 [![English](https://img.shields.io/badge/Language-English-blue)](README.md)
 [![Deutsch](https://img.shields.io/badge/Language-Deutsch-yellow)](README.de.md)
 
----
 
+---
 ## Installation
 Mit folgenden Schritten lässt sich der Patch installieren:
 
@@ -22,6 +22,7 @@ Extra1 findest du unter The `Settlers - Rise of an Empire - History Edition\Data
 ### Original
 tba
 
+---
 ## Deinstallation
 Mit folgenden Schritten lässt sich der Patch deinstallieren:
 
@@ -34,8 +35,8 @@ Mit folgenden Schritten lässt sich der Patch deinstallieren:
 ### Original
 tba
 
----
 
+---
 ## Features
 Folgende Änderungen wurden vorgenommen:
 - Ritter
