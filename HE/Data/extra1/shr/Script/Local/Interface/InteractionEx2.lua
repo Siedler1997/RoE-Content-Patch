@@ -193,7 +193,7 @@ function InitOverwriteInteractionEx2()
                     XGUIEng.SetMaterialTexture(LogoWidget, 0, "Frames2.png")
                     XGUIEng.SetMaterialTexture(PatternWidget, 0, "CoA_Small.png")
                     g_CoatOfArm.UpdateGender(true, nil, LogoWidget)
-                    g_CoatOfArm.UpdatePattern(true, nil, nil, PatternWidget)
+                    g_CoatOfArm.UpdatePattern(true, nil, nil, PatternWidget,nil,GetPlayerColor(_PlayerID))
                 else
                     OldGUI_Interaction_SetPlayerIcon(_PlayerIconContainer, _PlayerID)
                 end

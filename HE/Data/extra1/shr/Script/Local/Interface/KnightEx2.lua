@@ -210,6 +210,7 @@ function InitOverwriteKnightEx2()
                 TechnologiesNotShownForKnightTitle[Technologies.R_Beautification_ExecutionerPlace] = true
                 TechnologiesNotShownForKnightTitle[Technologies.R_Beautification_Flowerpot_Round] = true
                 TechnologiesNotShownForKnightTitle[Technologies.R_SpecialEdition_StatueFamily] = true
+                TechnologiesNotShownForKnightTitle[Technologies.R_SpecialEdition_StatueProduction] = true
                 TechnologiesNotShownForKnightTitle[Technologies.R_Beautification_BrothersInArms] = true
                 TechnologiesNotShownForKnightTitle[Technologies.R_Beautification_StoneBench] = true
                 TechnologiesNotShownForKnightTitle[Technologies.R_Beautification_Brazier] = true

@@ -123,8 +123,11 @@ function g_CoatOfArm.UpdatePattern( _IsSmall, _OptionalPattern, _OptionalGender,
 end
 -----------------------------------------------------------------------------------------------------
 function g_CoatOfArm.UpdatePatternByPlayerColor(_IsSmall)
-    local playerID = GUI.GetPlayerID()
-    local r,g,b = GUI.GetPlayerColor(playerID)
+    g_CoatOfArm.UpdatePattern(_IsSmall, nil, nil, nil, nil, GetPlayerColor(GUI.GetPlayerID()))
+end
+
+function GetPlayerColor(_playerID)
+    local r,g,b = GUI.GetPlayerColor(_playerID)
     local colorIndex = 1
     for i, v in ipairs(g_CoatOfArm.ColorRGBList) do
         if v.r == r and v.g == g and v.b == b then
@@ -132,5 +135,5 @@ function g_CoatOfArm.UpdatePatternByPlayerColor(_IsSmall)
             --return true;
         end
     end
-    g_CoatOfArm.UpdatePattern(_IsSmall, nil, nil, nil, nil, colorIndex)
+    return colorIndex
 end
