@@ -1,14 +1,17 @@
-# Unofficial RoE Content Patch
+# Inoffizieller AeK Content Patch
 Dieser inoffizielle Content-Patch nimmt einige Optimierungen am Spiel 'Die Siedler - Aufstieg eines Königreichs' vor und fügt neuen Content hinzu.
 
 
-## Choose yout language / Wähle deine Sprache
+## Choose your language / Wähle deine Sprache
 [![English](https://img.shields.io/badge/Language-English-blue)](README.md)
 [![Deutsch](https://img.shields.io/badge/Language-Deutsch-yellow)](README.de.md)
 
+---
 
 ## Installation
 Mit folgenden Schritten lässt sich der Patch installieren:
+
+### History Edition
 1. Lege eine Sicherheitskopie von `extra1` unter dem Namen `extra1_orig` an.
 Extra1 findest du unter The `Settlers - Rise of an Empire - History Edition\Data`. Du kannst die Kopie nennen, wie du willst.
 2. Projekt über Code -> Download ZIP herunterladen
@@ -16,14 +19,22 @@ Extra1 findest du unter The `Settlers - Rise of an Empire - History Edition\Data
 4. Ändere die Starteinstellungen in Steam bzw. Uplay, sodass das Programm mit `-EXTRA1` als Parameter ausgeführt wird.
 3. Zocken
 
+### Original
+tba
 
 ## Deinstallation
 Mit folgenden Schritten lässt sich der Patch deinstallieren:
+
+### History Edition
 1. Lösche `Settlers - Rise of an Empire - History Edition\Data\extra1`.
 2. Benenne die Sicherheitskopie von `extra1_orig` in `extra1` um.
 3. Entferne `-EXTRA1` aus den Startoptionen von Steam bzw. Uplay.
 4. Vanilla zocken
 
+### Original
+tba
+
+---
 
 ## Features
 Folgende Änderungen wurden vorgenommen:

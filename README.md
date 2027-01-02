@@ -2,9 +2,9 @@
 Dieser inoffizielle Content-Patch nimmt einige Optimierungen am Spiel 'Die Siedler - Aufstieg eines Königreichs' vor und fügt neuen Content hinzu.
 
 
-## Choose yout language / Wähle deine Sprache
+## Choose your language / Wähle deine Sprache
 [![English](https://img.shields.io/badge/Language-English-blue)](README.md)
-[![Deutsch](https://https://img.shields.io/badge/Language-Deutsch-yellow)](README.de.md)
+[![Deutsch](https://img.shields.io/badge/Language-Deutsch-yellow)](README.de.md)
 
 
 ## Installation
