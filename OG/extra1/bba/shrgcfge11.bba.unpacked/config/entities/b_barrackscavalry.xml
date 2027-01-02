@@ -120,9 +120,9 @@
 		<SpouseProbabilityFactor>0.3</SpouseProbabilityFactor>
 
 		<OutStockCapacities>
+			<OutStockCapacity>3</OutStockCapacity>
+			<OutStockCapacity>6</OutStockCapacity>
 			<OutStockCapacity>9</OutStockCapacity>
-			<OutStockCapacity>12</OutStockCapacity>
-			<OutStockCapacity>18</OutStockCapacity>
 		</OutStockCapacities>
 
 		<MaxNumberOfUpgrades>2</MaxNumberOfUpgrades>

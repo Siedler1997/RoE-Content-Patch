@@ -10,8 +10,8 @@ GameCallback_LoadScriptFiles = function()
 
     Script.Load( "Script\\Shared\\ScriptSystems\\SharedConstantsEx1.lua" )
     
+    Script.Load( "Script\\Global\\ScriptSystems\\GlobalQuestSystemEx1.lua" )
     Script.Load( "Script\\Global\\ScriptSystems\\GlobalGameCallBacksEx1.lua" )
-    Script.Load( "Script\\Global\\ScriptSystems\\GlobalEndStatisticSystemEx1.lua" )
 
     -- load overwrite functions
     Script.Load("Script\\Global\\OverwriteFunctions.lua" )
@@ -25,6 +25,7 @@ GameCallback_LoadScriptFiles = function()
     Script.Load("Script\\Shared\\ScriptSystems\\SharedMultiplayerEx2.lua" )
     InitSharedOverwriteEx2()
 
+    Script.Load( "Script\\Global\\AI\\AIPlayerEx2.lua" )
     Script.Load( "Script\\Global\\MainMapScript\\GlobalMainMapScriptEx2.lua" )
     Script.Load( "Script\\Global\\Multiplayer\\MultiplayerEx2.lua" )
     Script.Load( "Script\\Global\\ScriptSystems\\GlobalEndStatisticSystemEx2.lua" )
@@ -34,7 +35,7 @@ GameCallback_LoadScriptFiles = function()
     InitOverwriteGlobalMainMapScriptEx2()
     InitOverwriteMultiplayerEx2()
     InitOverwriteGlobalEndStatisticSystemEx2()
-    InitOverwriteFreeSettleModeEx2()
+    InitOverwriteGlobalFreeSettleModeSystemEx2()
     InitOverwriteGlobalMerchantSystemEx2()
     InitOverwriteGlobalQuestSystemEx2()
 
